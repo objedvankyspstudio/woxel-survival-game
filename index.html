@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#75a9d2" />
+    <title>VOXEL SURVIVAL</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="menu" class="menu">
+        <h1>VOXEL SURVIVAL</h1>
+        <p>Klasická kocková survival hra</p>
+        <button id="play">HRAŤ</button>
+        <p class="help">Počítač: WASD – pohyb · myš – rozhľad · Space – skok · ľavé tlačidlo – ťažba · pravé – položenie bloku</p>
+        <p class="help">Mobil: ľavý joystick – pohyb · potiahni pravú stranu – rozhľad · tlačidlá – skok, ťažba a stavanie</p>
+      </div>
+      <div id="hud">
+        <div id="crosshair">+</div>
+        <div id="status">REŽIM: CREATIVE</div>
+        <div id="hotbar"></div>
+        <div id="mobile">
+          <div id="stick"><div id="knob"></div></div>
+          <div class="mobile-actions">
+            <button id="jump">↑</button><button id="break">ŤAŽ</button><button id="place">POLOŽ</button>
+          </div>
+        </div>
+        <div id="hint">Klikni do hry pre uzamknutie myši · ESC otvorí menu</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
